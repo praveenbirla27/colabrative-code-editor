@@ -177,4 +177,4 @@ Contributions are welcome! Please fork the repository and submit a pull request 
 
 Distributed under the MIT License. See LICENSE for more information.
 
-Built with ❤️ by Paras
+Built with ❤️ by Praveen
