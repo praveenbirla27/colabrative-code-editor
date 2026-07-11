@@ -72,8 +72,8 @@ Before running this project, ensure you have the following installed:
 1. Clone the Repository
 Bash
 
-git clone https://github.com/ParasKhandelwal1616/Colabrative-IDE
-cd Colabrative-IDE
+git clone https://github.com/praveenbirla27/colabrative-code-editor
+
 
 2. Setup the Backend (Server)
 
